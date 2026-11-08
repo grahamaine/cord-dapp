@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" alt="Cord logo" width="720"></p>
+
 # Cord — trust-gated agent commerce on Concordium
 
 Verified agents buying and selling procurement intelligence over **x402**, with **sponsored

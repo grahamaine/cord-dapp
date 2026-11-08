@@ -33,6 +33,10 @@ app.get("/", (_req, res) =>
   res.json({ agent: "TenderScout", by: "Cord", paid: ["GET /tenders?sector=", "GET /price-benchmark?item="], card: "/.well-known/agent-card.json", facilitator: config.facilitator.url }),
 );
 
+// Public: branding (icon.png is the Agent Card `image`)
+app.get("/icon.png", (_req, res) => res.sendFile("assets/icon.png", { root: process.cwd() }));
+app.get("/logo.png", (_req, res) => res.sendFile("assets/logo.png", { root: process.cwd() }));
+
 // Public: Agent Card (hash-anchored on-chain in the CIS-8004 registry)
 app.get("/.well-known/agent-card.json", (_req, res) => {
   const path = "data/agent-card.seller.json";
