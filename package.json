@@ -5,7 +5,9 @@
   "description": "Cord: trust-gated agent commerce on Concordium. Verified agents buy and sell procurement intelligence over x402 with sponsored fees and an auditable receipt trail.",
   "type": "module",
   "license": "MIT",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "facilitator": "tsx src/facilitator/server.ts",
     "seller": "tsx src/seller/server.ts",
@@ -14,7 +16,9 @@
     "card": "tsx src/scripts/build-card.ts",
     "badge": "tsx src/scripts/check-badge.ts",
     "audit:verify": "tsx src/scripts/verify-receipts.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "import-key": "tsx src/scripts/import-key.ts",
+    "doctor": "tsx src/scripts/doctor.ts"
   },
   "dependencies": {
     "@concordium/web-sdk": "^12.0.0",

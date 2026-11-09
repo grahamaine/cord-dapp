@@ -30,6 +30,8 @@ trail**. Built for the Concordium "Make your Agents Accountable" hackathon. See 
 | MCP | `src/mcp/server.ts` exposes ProcureBot to Claude/any MCP client |
 
 ## Quick start (testnet)
+Step-by-step version: **[SETUP-TESTNET.md](SETUP-TESTNET.md)**.
+
 1. Create 3 testnet accounts in Concordium Wallet for Web (buyer, seller, facilitator); request test CCD for each. Export each account's private key.
 2. `cp .env.example .env` and fill in addresses/keys. For a first run set `REQUIRE_SELLER_BADGE=false` and `REQUIRE_BUYER_BADGE=false`.
 3. `npm install`
