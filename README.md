@@ -16,6 +16,10 @@ Built for the Concordium **"Make your Agents Accountable"** hackathon (Encode).
 - 🌐 Public site: https://cord-dapp.vercel.app (agents verified live, payments and account balances read from the chain)
 - ✅ **Judge view: https://cord-dapp.vercel.app/judge**: the real records, re-checked against Concordium
 - 🖥️ Owner dashboard: http://localhost:4030 (runs on the owner's computer only; it holds ProcureBot's key, see [Run it](#run-it-testnet))
+- 🤖 **AI agent for judges**: the site's "Open the AI agent" button opens a no-password judge link to the live agent.
+  The agent holds ProcureBot's signing key, so it runs on the owner's computer, not on Vercel: the link works only
+  while that computer is running it, and it changes on each restart. If it doesn't open, the judge view and public
+  site still show every record checked against the chain, or you can run the agent yourself ([Run it](#run-it-testnet)).
 
 **Live proof on Concordium testnet (20 Nov 2026).** The judge view's live check passes: audit log (37 entries) and
 receipts (8) chains intact, all 3 anchors match their on-chain data, all 4 payments finalized.
@@ -30,6 +34,10 @@ receipts (8) chains intact, all 3 anchors match their on-chain data, all 4 payme
 | Audit anchor: entries 1–19, receipts 1–2 | | owner | [12650e36…](https://ccdexplorer.io/testnet/transaction/12650e367d5ffb94482a9c4b87a8c08c3b5ec418e8e78a54b28888110614799c) |
 | Audit anchor: entries 1–35, receipts 1–8 | | owner | [c5c36694…](https://ccdexplorer.io/testnet/transaction/c5c36694428de46b6d49d29d00399827ddf4eb347c54b6ab0911ec4b8b79ddca) |
 | Audit anchor: entries 1–36, receipts 1–8 | | owner | [fb3325d2…](https://ccdexplorer.io/testnet/transaction/fb3325d2e26412b6bc1422857c45fb28d32d120aea9e0fa8de52261b4c398af2) |
+
+**Judge-mode payment (29 Nov 2026).** Through the open (no-password) judge link, a €250 demo invoice was created,
+prepared by ProcureBot and released as a judge, fee sponsored by the facilitator:
+[da46478c…](https://ccdexplorer.io/testnet/transaction/da46478c04111d38c3722a5bd019c487e4d8e0c94ba9215054eb0903c4bfc320).
 
 **Live proof on Base and Solana (23–24 Nov 2026).** TenderScout's Base Sepolia and Solana devnet keys are linked
 through CIS-8 to its identity-verified Concordium owner, and ProcureBot paid supplier invoices on Base and on Solana
