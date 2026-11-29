@@ -5,3 +5,10 @@ data/receipts.jsonl
 data/policy.json
 data/cis8-link-*.json
 data/demo-invoices.json
+# Never commit keys: .env backups and copies (the template .env.example stays tracked)
+.env.*
+!.env.example
+# Live records on the owner's computer; they reach the judge view through npm run publish:judge
+data/audit.jsonl
+data/anchors.jsonl
+data/locks.json
