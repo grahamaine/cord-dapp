@@ -9,6 +9,7 @@
  * The snapshot is published from the owner's computer with `npm run publish:judge`. No keys are
  * needed or stored here, and nothing in this route can move money.
  */
+import { agentUrl, AGENT_LOCAL_LABEL } from "../lib/agent-link.js";
 import { Router } from "express";
 import { existsSync, readFileSync } from "node:fs";
 import { credentials } from "@grpc/grpc-js";
@@ -24,9 +25,9 @@ import type { Lock } from "../lib/locks.js";
 import { fmtAtomic } from "../lib/eur.js";
 
 const APP_NAME = process.env.APP_NAME || "Kakasa";
-// Where the AI agent (owner dashboard) runs. It holds a key, so it isn't on Vercel; set AGENT_URL to a tunnel link to override.
-const AGENT_URL = process.env.AGENT_URL || "http://localhost:4030/#agent";
-const AGENT_URL_LABEL = AGENT_URL.replace(/^https?:\/\//, "").replace(/\/?#.*$/, "");
+// Where the AI agent (owner dashboard) runs: it holds a key, so it isn't on Vercel. See src/lib/agent-link.ts.
+const AGENT_URL = agentUrl();
+const AGENT_URL_LABEL = AGENT_LOCAL_LABEL;
 const SNAPSHOT = "judge/snapshot.json";
 const PAGE = "src/judge/index.html";
 

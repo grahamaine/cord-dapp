@@ -6,6 +6,7 @@
  * Uses only public data: the registry's badge checks and the seller account's on-chain
  * transaction history. No keys, no local files, nothing that can move money.
  */
+import { agentUrl, AGENT_LOCAL_LABEL, agentLinkRouter } from "../lib/agent-link.js";
 import { Router, type Request } from "express";
 import { existsSync, readFileSync } from "node:fs";
 import { getExplorerTxUrl } from "@x402/concordium";
@@ -17,9 +18,9 @@ import { tokenBalances } from "../lib/plt.js";
 import { onChain, readSnapshot } from "../judge/routes.js";
 
 const APP_NAME = process.env.APP_NAME || "Kakasa";
-// Where the AI agent (owner dashboard) runs. It holds a key, so it isn't on Vercel; set AGENT_URL to a tunnel link to override.
-const AGENT_URL = process.env.AGENT_URL || "http://localhost:4030/#agent";
-const AGENT_URL_LABEL = AGENT_URL.replace(/^https?:\/\//, "").replace(/\/?#.*$/, "");
+// Where the AI agent (owner dashboard) runs: it holds a key, so it isn't on Vercel. See src/lib/agent-link.ts.
+const AGENT_URL = agentUrl();
+const AGENT_URL_LABEL = AGENT_LOCAL_LABEL;
 const TESTNET = config.network === "ccd:4221332d34e1694168c2a0c0b3fd0f27";
 const WALLET_PROXY = process.env.WALLET_PROXY || (TESTNET ? "https://wallet-proxy.testnet.concordium.com" : "https://wallet-proxy.mainnet.concordium.software");
 
@@ -171,6 +172,7 @@ const page = () =>
 export function publicRouter() {
   const r = Router();
   mountAssets(r);
+  r.use(agentLinkRouter(APP_NAME)); // GET /agent: fixed address that forwards to the live agent
   r.get("/", (req, res, next) => (wantsHtml(req) ? res.type("html").send(page()) : next()));
   r.get("/api/public/overview", async (_req, res) => {
     try {

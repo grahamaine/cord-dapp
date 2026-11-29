@@ -16,9 +16,9 @@ Built for the Concordium **"Make your Agents Accountable"** hackathon (Encode).
 - 🌐 Public site: https://cord-dapp.vercel.app (agents verified live, payments and account balances read from the chain)
 - ✅ **Judge view: https://cord-dapp.vercel.app/judge**: the real records, re-checked against Concordium
 - 🖥️ Owner dashboard: http://localhost:4030 (runs on the owner's computer only; it holds ProcureBot's key, see [Run it](#run-it-testnet))
-- 🤖 **AI agent for judges**: the site's "Open the AI agent" button opens a no-password judge link to the live agent.
-  The agent holds ProcureBot's signing key, so it runs on the owner's computer, not on Vercel: the link works only
-  while that computer is running it, and it changes on each restart. If it doesn't open, the judge view and public
+- 🤖 **AI agent for judges: https://cord-dapp.vercel.app/agent** (no password). The agent holds ProcureBot's signing
+  key, so it runs on the owner's computer, not on Vercel: this fixed address forwards to it while that computer is
+  running it. If it doesn't open, the judge view and public
   site still show every record checked against the chain, or you can run the agent yourself ([Run it](#run-it-testnet)).
 
 **Live proof on Concordium testnet (20 Nov 2026).** The judge view's live check passes: audit log (37 entries) and
@@ -274,7 +274,7 @@ Without `DASHBOARD_PASSWORD`, any request arriving through a tunnel is refused, 
 
 ### Judge demo mode (`JUDGE_OPEN` or `JUDGE_PASSWORD`)
 **Simplest, no passwords:** set `JUDGE_OPEN=true` in `.env`, run `npm run all -- --remote` and send judges the
-printed link (or set it as `AGENT_URL` in Vercel so the site's "Open the AI agent" buttons go there). Anyone on the
+fixed address https://cord-dapp.vercel.app/agent (it always forwards to the current link). Anyone on the
 link is a judge with the limits below; on your own computer you are the owner without signing in, and no one is
 shown a sign-in page (`/login` goes straight to the dashboard; owners who set `DASHBOARD_PASSWORD` can still sign in
 through the link at `/login?owner`).
@@ -287,12 +287,14 @@ Step by step on Windows (PowerShell):
    `$env:Path = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User")`
 3. From the `cord-dapp` folder: `npm.cmd run all -- --remote --doctor`. The summary should read
    **Judge demo: on, no passwords**.
-4. On a slower PC the dashboard can take a few minutes to answer, and the link step may give up first ("The dashboard
-   isn't running on port 4030"). Once `[web] Kakasa dashboard on http://127.0.0.1:4030` appears, run
-   `npm.cmd run remote` in a second window to get the `https://….trycloudflare.com/#agent` link.
-5. Set that link as `AGENT_URL` in Vercel (Production and Preview) and **redeploy**; the site only picks it up on a new
-   deployment. Never use `http://localhost:4030` there: on a judge's computer that points at their own machine.
-6. Keep both windows open while judges use it. A restart gives a new link, so update `AGENT_URL` again.
+4. `npm run remote` (started by `--remote`) waits for the dashboard, however slow the PC, then opens the tunnel and
+   **points the fixed judge address https://cord-dapp.vercel.app/agent at it** by pushing the new link to the
+   `agent-link` branch (one small commit with your usual git sign-in; Vercel doesn't build that branch). Judges always
+   use that address, and nothing changes in Vercel when you restart. If the PC is off, it shows an "agent offline"
+   page pointing to the judge view. (`AGENT_LINK_PUBLISH=false` turns this off.)
+5. Leave `AGENT_URL` unset in Vercel: the site's "Open the AI agent" buttons go to `/agent`. Never set it to
+   `http://localhost:4030`, which on a judge's computer points at their own machine.
+6. Keep the windows open while judges use it.
 7. As the owner, use `http://localhost:4030/` on this computer (not the trycloudflare link, which makes you a judge):
    wallet-signed Release and **Anchor now** are owner-only. Afterwards, `npm.cmd run publish:judge` updates the
    public judge view.
