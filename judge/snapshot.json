@@ -1,7 +1,7 @@
 {
  "kind": "cord-judge-snapshot",
  "version": 1,
- "publishedAt": "2026-11-29T06:40:36.724Z",
+ "publishedAt": "2026-11-29T07:05:35.631Z",
  "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
  "accounts": {
   "procurebot": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
@@ -2611,6 +2611,45 @@
    "ts": "2026-11-29T06:08:57.442Z",
    "prevHash": "f302eb0c36bee9866f74741537c26bc6e3887434418060fde2dc9484bfaba7e4",
    "hash": "90cfaa36b7b3c8ebecbd8603ab3e4a43f7ff6c664790dab15cb4b9a50702bd1c"
+  },
+  {
+   "actor": "owner",
+   "op": "anchor",
+   "outcome": "ok",
+   "detail": "Audit trail anchored on Concordium at #106 (receipts #18)",
+   "data": {
+    "txHash": "cecafebcb147e5fccca412001e888ed2896bb90f70f46cb25bca8b1f1a863ac6"
+   },
+   "seq": 107,
+   "ts": "2026-11-29T06:48:23.983Z",
+   "prevHash": "90cfaa36b7b3c8ebecbd8603ab3e4a43f7ff6c664790dab15cb4b9a50702bd1c",
+   "hash": "d064585c0993b78af7b3cf31e7f719af33edcfd0dec9f4bb9921dcc940e33ada"
+  },
+  {
+   "actor": "owner",
+   "op": "anchor",
+   "outcome": "ok",
+   "detail": "Audit trail anchored on Concordium at #107 (receipts #18)",
+   "data": {
+    "txHash": "2a0be21151b51d9a4e224f354000202df107840b70ba3c71780d66350afbc0e4"
+   },
+   "seq": 108,
+   "ts": "2026-11-29T06:49:26.017Z",
+   "prevHash": "d064585c0993b78af7b3cf31e7f719af33edcfd0dec9f4bb9921dcc940e33ada",
+   "hash": "29773e8a3abb25907d1c29a9860433577f448206d17b005735af2fab7390c885"
+  },
+  {
+   "actor": "owner",
+   "op": "anchor",
+   "outcome": "ok",
+   "detail": "Audit trail anchored on Concordium at #108 (receipts #18)",
+   "data": {
+    "txHash": "20174aab27751260fcfb439f9a49e4e3357b82a0c36371041ad939be6b229ea0"
+   },
+   "seq": 109,
+   "ts": "2026-11-29T06:49:52.035Z",
+   "prevHash": "29773e8a3abb25907d1c29a9860433577f448206d17b005735af2fab7390c885",
+   "hash": "8aa4aedbfd510266a82c5ef461eb1544319ea10751828b55f6b39fc2c5958970"
   }
  ],
  "receipts": [
@@ -2988,6 +3027,42 @@
    "receiptHash": "c24eb78a87f06f216638a7d452bd67d4daa557d73380f316b9ebd8a66c796a41",
    "txHash": "a3f3cbe804458e3eeeb27cb73915977aab6c0f937880eb2942cb8e62f0052b30",
    "explorerUrl": "https://ccdexplorer.io/testnet/transaction/a3f3cbe804458e3eeeb27cb73915977aab6c0f937880eb2942cb8e62f0052b30",
+   "sender": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
+   "finalized": true
+  },
+  {
+   "at": "2026-11-29T06:48:23.941Z",
+   "data": "cord:audit:v1|a=106:90cfaa36b7b3c8ebecbd8603ab3e4a43f7ff6c664790dab15cb4b9a50702bd1c|r=18:b11ccc9e2af9502a035fadcaf2959336022909871d691f5ec34f43de9db2a196",
+   "auditSeq": 106,
+   "auditHash": "90cfaa36b7b3c8ebecbd8603ab3e4a43f7ff6c664790dab15cb4b9a50702bd1c",
+   "receiptSeq": 18,
+   "receiptHash": "b11ccc9e2af9502a035fadcaf2959336022909871d691f5ec34f43de9db2a196",
+   "txHash": "cecafebcb147e5fccca412001e888ed2896bb90f70f46cb25bca8b1f1a863ac6",
+   "explorerUrl": "https://ccdexplorer.io/testnet/transaction/cecafebcb147e5fccca412001e888ed2896bb90f70f46cb25bca8b1f1a863ac6",
+   "sender": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
+   "finalized": true
+  },
+  {
+   "at": "2026-11-29T06:49:25.998Z",
+   "data": "cord:audit:v1|a=107:d064585c0993b78af7b3cf31e7f719af33edcfd0dec9f4bb9921dcc940e33ada|r=18:b11ccc9e2af9502a035fadcaf2959336022909871d691f5ec34f43de9db2a196",
+   "auditSeq": 107,
+   "auditHash": "d064585c0993b78af7b3cf31e7f719af33edcfd0dec9f4bb9921dcc940e33ada",
+   "receiptSeq": 18,
+   "receiptHash": "b11ccc9e2af9502a035fadcaf2959336022909871d691f5ec34f43de9db2a196",
+   "txHash": "2a0be21151b51d9a4e224f354000202df107840b70ba3c71780d66350afbc0e4",
+   "explorerUrl": "https://ccdexplorer.io/testnet/transaction/2a0be21151b51d9a4e224f354000202df107840b70ba3c71780d66350afbc0e4",
+   "sender": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
+   "finalized": true
+  },
+  {
+   "at": "2026-11-29T06:49:52.032Z",
+   "data": "cord:audit:v1|a=108:29773e8a3abb25907d1c29a9860433577f448206d17b005735af2fab7390c885|r=18:b11ccc9e2af9502a035fadcaf2959336022909871d691f5ec34f43de9db2a196",
+   "auditSeq": 108,
+   "auditHash": "29773e8a3abb25907d1c29a9860433577f448206d17b005735af2fab7390c885",
+   "receiptSeq": 18,
+   "receiptHash": "b11ccc9e2af9502a035fadcaf2959336022909871d691f5ec34f43de9db2a196",
+   "txHash": "20174aab27751260fcfb439f9a49e4e3357b82a0c36371041ad939be6b229ea0",
+   "explorerUrl": "https://ccdexplorer.io/testnet/transaction/20174aab27751260fcfb439f9a49e4e3357b82a0c36371041ad939be6b229ea0",
    "sender": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
    "finalized": true
   }
