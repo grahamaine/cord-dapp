@@ -1,7 +1,7 @@
 {
  "kind": "cord-judge-snapshot",
  "version": 1,
- "publishedAt": "2026-11-24T08:37:35.704Z",
+ "publishedAt": "2026-11-29T06:40:36.724Z",
  "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
  "accounts": {
   "procurebot": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
@@ -842,6 +842,150 @@
    "txHash": "bo7HQW1E1fMQ2iyjJHeUswZU9mqyEv52icX28jAEMfJcXKL3Sseaq6wM2RZeWrpykLcjg8zyVfwSqEGdjq1bHXk",
    "explorerUrl": "https://explorer.solana.com/tx/bo7HQW1E1fMQ2iyjJHeUswZU9mqyEv52icX28jAEMfJcXKL3Sseaq6wM2RZeWrpykLcjg8zyVfwSqEGdjq1bHXk?cluster=devnet",
    "receiptSeq": 14
+  },
+  {
+   "id": "LCK-393BFF",
+   "invoiceId": "DEMO-293B",
+   "supplier": "Mother Laundry",
+   "category": "Laundry",
+   "description": "Extra linen run (judge demo)",
+   "payTo": "3wT8KDVgXJY3XRLkUg4nbDvo6G2SnFqtTVEmPMv7UbyonPh6h8",
+   "amountEur": 250,
+   "amount": "25000",
+   "asset": "CCD",
+   "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+   "payPath": "/invoices/DEMO-293B/pay",
+   "status": "released",
+   "createdAt": "2026-11-29T05:15:26.922Z",
+   "updatedAt": "2026-11-29T05:17:00.597Z",
+   "history": [
+    {
+     "op": "create",
+     "at": "2026-11-29T05:15:26.924Z",
+     "actor": "agent",
+     "outcome": "ok",
+     "note": "Lock opened for DEMO-293B (Mother Laundry), €250"
+    },
+    {
+     "op": "fund",
+     "at": "2026-11-29T05:15:27.165Z",
+     "actor": "agent",
+     "outcome": "ok",
+     "note": "€250 set aside against today's budget"
+    },
+    {
+     "op": "send",
+     "at": "2026-11-29T05:15:27.227Z",
+     "actor": "agent",
+     "outcome": "ok",
+     "note": "Checks passed: payee Verified by Concordium, within limits. Awaiting human release."
+    },
+    {
+     "op": "approve",
+     "at": "2026-11-29T05:16:40.134Z",
+     "actor": "judge",
+     "outcome": "ok",
+     "note": "Release approved in judge demo mode by a signed-in judge (testnet, capped; not an owner wallet signature)"
+    },
+    {
+     "op": "release",
+     "at": "2026-11-29T05:17:00.597Z",
+     "actor": "judge",
+     "outcome": "ok",
+     "note": "Released by judge: €250 settled on Concordium as 0.025 CCD (fee sponsored)"
+    }
+   ],
+   "checks": {
+    "at": "2026-11-29T05:15:27.227Z",
+    "badgeVerified": true,
+    "badgeIssues": [],
+    "policy": null
+   },
+   "approval": {
+    "account": "judge-demo",
+    "method": "judge",
+    "at": "2026-11-29T05:16:40.134Z",
+    "nonce": "efe97de936925a6c4dd249dc",
+    "message": "Kakasa · judge demo approval\nLock: LCK-393BFF\nInvoice: DEMO-293B\nAmount: EUR 250 (demo)\nApproved by a signed-in judge at 2026-11-29T05:16:40.134Z (no owner wallet signature).",
+    "signature": null
+   },
+   "txHash": "da46478c04111d38c3722a5bd019c487e4d8e0c94ba9215054eb0903c4bfc320",
+   "explorerUrl": "https://ccdexplorer.io/testnet/transaction/da46478c04111d38c3722a5bd019c487e4d8e0c94ba9215054eb0903c4bfc320",
+   "receiptSeq": 15
+  },
+  {
+   "id": "LCK-C01F51",
+   "invoiceId": "DEMO-D644",
+   "supplier": "Pure Grow Africa",
+   "category": "Food supply",
+   "description": "Fruit top-up (judge demo)",
+   "payTo": "3wT8KDVgXJY3XRLkUg4nbDvo6G2SnFqtTVEmPMv7UbyonPh6h8",
+   "amountEur": 300,
+   "amount": "30000",
+   "asset": "CCD",
+   "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+   "payPath": "/invoices/DEMO-D644/pay",
+   "status": "released",
+   "createdAt": "2026-11-29T06:07:27.508Z",
+   "updatedAt": "2026-11-29T06:08:57.441Z",
+   "history": [
+    {
+     "op": "create",
+     "at": "2026-11-29T06:07:27.659Z",
+     "actor": "owner",
+     "outcome": "ok",
+     "note": "Lock opened for DEMO-D644 (Pure Grow Africa), €300"
+    },
+    {
+     "op": "fund",
+     "at": "2026-11-29T06:07:27.701Z",
+     "actor": "owner",
+     "outcome": "ok",
+     "note": "€300 set aside against today's budget"
+    },
+    {
+     "op": "send",
+     "at": "2026-11-29T06:07:30.290Z",
+     "actor": "agent",
+     "outcome": "ok",
+     "note": "Checks passed: payee Verified by Concordium, within limits. Awaiting human release."
+    },
+    {
+     "op": "approve",
+     "at": "2026-11-29T06:08:05.179Z",
+     "actor": "owner",
+     "outcome": "ok",
+     "note": "Release signed by owner wallet 39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd"
+    },
+    {
+     "op": "release",
+     "at": "2026-11-29T06:08:57.441Z",
+     "actor": "owner",
+     "outcome": "ok",
+     "note": "Released by owner: €300 settled on Concordium as 0.03 CCD (fee sponsored)"
+    }
+   ],
+   "checks": {
+    "at": "2026-11-29T06:07:30.290Z",
+    "badgeVerified": true,
+    "badgeIssues": [],
+    "policy": null
+   },
+   "approval": {
+    "account": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
+    "nonce": "6ac855c8af387c2e8e1921e1",
+    "message": "Kakasa · release approval\nLock: LCK-C01F51\nInvoice: DEMO-D644\nSupplier: Pure Grow Africa\nAmount: EUR 300 (demo)\nPayee: 3wT8KDVgXJY3XRLkUg4nbDvo6G2SnFqtTVEmPMv7UbyonPh6h8\nNetwork: testnet\nNonce: 6ac855c8af387c2e8e1921e1\nExpires: 2026-11-29T06:12:45.454Z\nI approve this payment prepared by an AI agent.",
+    "signature": {
+     "0": {
+      "0": "d0f1e88183ee265b1d7bcd7014ebc29de79230a3dd2143e902e5b6e62c371e215e99efe4bf55275f8d15dbd7f62565dabacd236454d1647f16a857dc6c9e210e"
+     }
+    },
+    "at": "2026-11-29T06:08:05.178Z",
+    "method": "wallet"
+   },
+   "txHash": "c946b7075eaf38dea7635c66c8331353a1a5ca7f4149f20a0cf43cc2d4dca5b4",
+   "explorerUrl": "https://ccdexplorer.io/testnet/transaction/c946b7075eaf38dea7635c66c8331353a1a5ca7f4149f20a0cf43cc2d4dca5b4",
+   "receiptSeq": 17
   }
  ],
  "audit": [
@@ -2231,6 +2375,242 @@
    "ts": "2026-11-24T07:52:53.720Z",
    "prevHash": "76018d7b815ac347820505e690c09fa2b25fd26e2775e8a7b53842394606bec4",
    "hash": "91f4568983bd201eecd7aee2dfdfcaa4537a17b214b54884c77a1c7fff213272"
+  },
+  {
+   "actor": "judge",
+   "op": "demo-invoice",
+   "outcome": "ok",
+   "detail": "Judge demo invoice DEMO-293B created: Mother Laundry, €250",
+   "seq": 91,
+   "ts": "2026-11-29T05:15:18.768Z",
+   "prevHash": "91f4568983bd201eecd7aee2dfdfcaa4537a17b214b54884c77a1c7fff213272",
+   "hash": "8df400e94bcf29b834e8665473b7d2dc97839ad6f5864391c1740d8cdf9f1e80"
+  },
+  {
+   "actor": "agent",
+   "op": "create",
+   "lockId": "LCK-393BFF",
+   "outcome": "ok",
+   "detail": "Lock opened for DEMO-293B (Mother Laundry), €250",
+   "data": {
+    "invoiceId": "DEMO-293B",
+    "amountEur": 250,
+    "status": "created"
+   },
+   "seq": 92,
+   "ts": "2026-11-29T05:15:26.928Z",
+   "prevHash": "8df400e94bcf29b834e8665473b7d2dc97839ad6f5864391c1740d8cdf9f1e80",
+   "hash": "5e3c389db87324ab85d8aed350391c8ff27324e26037387cc03965b944b8b58f"
+  },
+  {
+   "actor": "agent",
+   "op": "fund",
+   "lockId": "LCK-393BFF",
+   "outcome": "ok",
+   "detail": "€250 set aside against today's budget",
+   "data": {
+    "invoiceId": "DEMO-293B",
+    "amountEur": 250,
+    "status": "funded"
+   },
+   "seq": 93,
+   "ts": "2026-11-29T05:15:27.168Z",
+   "prevHash": "5e3c389db87324ab85d8aed350391c8ff27324e26037387cc03965b944b8b58f",
+   "hash": "a3c295b42572b92a95a8dc493d518fb0ba1289c0f513200b64849b3f63c870b2"
+  },
+  {
+   "actor": "agent",
+   "op": "send",
+   "lockId": "LCK-393BFF",
+   "outcome": "ok",
+   "detail": "Checks passed: payee Verified by Concordium, within limits. Awaiting human release.",
+   "data": {
+    "invoiceId": "DEMO-293B",
+    "amountEur": 250,
+    "status": "sent",
+    "badgeVerified": true
+   },
+   "seq": 94,
+   "ts": "2026-11-29T05:15:27.231Z",
+   "prevHash": "a3c295b42572b92a95a8dc493d518fb0ba1289c0f513200b64849b3f63c870b2",
+   "hash": "b756ee54131bf7021ca7a02f86fa6b44d72d40de7ffed891c37a6ca2a4ed47e5"
+  },
+  {
+   "actor": "agent",
+   "op": "chat",
+   "outcome": "ok",
+   "detail": "Judge asked: \"Pay the laundry invoice\" → prepare_payment",
+   "data": {
+    "mode": "builtin"
+   },
+   "seq": 95,
+   "ts": "2026-11-29T05:15:27.319Z",
+   "prevHash": "b756ee54131bf7021ca7a02f86fa6b44d72d40de7ffed891c37a6ca2a4ed47e5",
+   "hash": "baac77cced3561f08605932e752eb51c4d6fce9f66954b50eee7a06267251adc"
+  },
+  {
+   "actor": "judge",
+   "op": "approve",
+   "lockId": "LCK-393BFF",
+   "outcome": "ok",
+   "detail": "Release approved in judge demo mode by a signed-in judge (testnet, capped; not an owner wallet signature)",
+   "data": {
+    "invoiceId": "DEMO-293B",
+    "amountEur": 250,
+    "status": "sent",
+    "account": "judge-demo",
+    "method": "judge"
+   },
+   "seq": 96,
+   "ts": "2026-11-29T05:16:40.136Z",
+   "prevHash": "baac77cced3561f08605932e752eb51c4d6fce9f66954b50eee7a06267251adc",
+   "hash": "49d08a7b370ae2495bbf033f8d050da52e9213a5919c12f269d65e8b43f16fac"
+  },
+  {
+   "actor": "judge",
+   "op": "release",
+   "lockId": "LCK-393BFF",
+   "outcome": "ok",
+   "detail": "Released by judge: €250 settled on Concordium as 0.025 CCD (fee sponsored)",
+   "data": {
+    "invoiceId": "DEMO-293B",
+    "amountEur": 250,
+    "status": "released",
+    "txHash": "da46478c04111d38c3722a5bd019c487e4d8e0c94ba9215054eb0903c4bfc320"
+   },
+   "seq": 97,
+   "ts": "2026-11-29T05:17:00.600Z",
+   "prevHash": "49d08a7b370ae2495bbf033f8d050da52e9213a5919c12f269d65e8b43f16fac",
+   "hash": "ed5f9bf6e3044ecced8c6132f79b1b012cbb301fb3ef69950210d104b21457d0"
+  },
+  {
+   "actor": "owner",
+   "op": "demo-invoice",
+   "outcome": "ok",
+   "detail": "Judge demo invoice DEMO-D644 created: Pure Grow Africa, €300",
+   "seq": 98,
+   "ts": "2026-11-29T06:04:57.999Z",
+   "prevHash": "ed5f9bf6e3044ecced8c6132f79b1b012cbb301fb3ef69950210d104b21457d0",
+   "hash": "2153542b94d5144657659249a372b3312c158d75059fc466dc5508801700a705"
+  },
+  {
+   "actor": "owner",
+   "op": "demo-invoice",
+   "outcome": "ok",
+   "detail": "Judge demo invoice DEMO-138A created: Airport Taxi Services (Entebbe), €850",
+   "seq": 99,
+   "ts": "2026-11-29T06:05:11.287Z",
+   "prevHash": "2153542b94d5144657659249a372b3312c158d75059fc466dc5508801700a705",
+   "hash": "f50672eacb9021685d8b0c5f6c0e574c3ec6adeec80998d14e09c1c5cc99c520"
+  },
+  {
+   "actor": "agent",
+   "op": "chat",
+   "outcome": "ok",
+   "detail": "Owner asked: \"Airport Taxi Services (Entebbe) · €850. Ask the Agent to pay it, or press Open lock.\" → prepare_payment",
+   "data": {
+    "mode": "builtin"
+   },
+   "seq": 100,
+   "ts": "2026-11-29T06:05:26.701Z",
+   "prevHash": "f50672eacb9021685d8b0c5f6c0e574c3ec6adeec80998d14e09c1c5cc99c520",
+   "hash": "277147b9f3598f353d3e200e97c0760b01881f59d258c41de6552df3c02e9c51"
+  },
+  {
+   "actor": "agent",
+   "op": "chat",
+   "outcome": "ok",
+   "detail": "Owner asked: \"pay the laundry invoice\" or \"pay INV-SEC-1130\" → prepare_payment",
+   "data": {
+    "mode": "builtin"
+   },
+   "seq": 101,
+   "ts": "2026-11-29T06:06:20.743Z",
+   "prevHash": "277147b9f3598f353d3e200e97c0760b01881f59d258c41de6552df3c02e9c51",
+   "hash": "55789f8da1ba5839d85c1919ed83d6541f31ee4ff7e4afead8d657b92f3f1564"
+  },
+  {
+   "actor": "owner",
+   "op": "create",
+   "lockId": "LCK-C01F51",
+   "outcome": "ok",
+   "detail": "Lock opened for DEMO-D644 (Pure Grow Africa), €300",
+   "data": {
+    "invoiceId": "DEMO-D644",
+    "amountEur": 300,
+    "status": "created"
+   },
+   "seq": 102,
+   "ts": "2026-11-29T06:07:27.664Z",
+   "prevHash": "55789f8da1ba5839d85c1919ed83d6541f31ee4ff7e4afead8d657b92f3f1564",
+   "hash": "83aaf1acff334bde8803603bcda04d0690305d9f2c974e1ebdeabbbcfc661e3b"
+  },
+  {
+   "actor": "owner",
+   "op": "fund",
+   "lockId": "LCK-C01F51",
+   "outcome": "ok",
+   "detail": "€300 set aside against today's budget",
+   "data": {
+    "invoiceId": "DEMO-D644",
+    "amountEur": 300,
+    "status": "funded"
+   },
+   "seq": 103,
+   "ts": "2026-11-29T06:07:27.703Z",
+   "prevHash": "83aaf1acff334bde8803603bcda04d0690305d9f2c974e1ebdeabbbcfc661e3b",
+   "hash": "ce7e3534940339e186c11e54bf9094cd515586e75ad4a28e06475a247e6540c9"
+  },
+  {
+   "actor": "agent",
+   "op": "send",
+   "lockId": "LCK-C01F51",
+   "outcome": "ok",
+   "detail": "Checks passed: payee Verified by Concordium, within limits. Awaiting human release.",
+   "data": {
+    "invoiceId": "DEMO-D644",
+    "amountEur": 300,
+    "status": "sent",
+    "badgeVerified": true
+   },
+   "seq": 104,
+   "ts": "2026-11-29T06:07:30.292Z",
+   "prevHash": "ce7e3534940339e186c11e54bf9094cd515586e75ad4a28e06475a247e6540c9",
+   "hash": "64d8f9a79ce2359388a4c84f0495112b74c7b2c5750e4cdeb3a92d4d6f503551"
+  },
+  {
+   "actor": "owner",
+   "op": "approve",
+   "lockId": "LCK-C01F51",
+   "outcome": "ok",
+   "detail": "Release signed by owner wallet 39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
+   "data": {
+    "invoiceId": "DEMO-D644",
+    "amountEur": 300,
+    "status": "sent",
+    "account": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd"
+   },
+   "seq": 105,
+   "ts": "2026-11-29T06:08:06.251Z",
+   "prevHash": "64d8f9a79ce2359388a4c84f0495112b74c7b2c5750e4cdeb3a92d4d6f503551",
+   "hash": "f302eb0c36bee9866f74741537c26bc6e3887434418060fde2dc9484bfaba7e4"
+  },
+  {
+   "actor": "owner",
+   "op": "release",
+   "lockId": "LCK-C01F51",
+   "outcome": "ok",
+   "detail": "Released by owner: €300 settled on Concordium as 0.03 CCD (fee sponsored)",
+   "data": {
+    "invoiceId": "DEMO-D644",
+    "amountEur": 300,
+    "status": "released",
+    "txHash": "c946b7075eaf38dea7635c66c8331353a1a5ca7f4149f20a0cf43cc2d4dca5b4"
+   },
+   "seq": 106,
+   "ts": "2026-11-29T06:08:57.442Z",
+   "prevHash": "f302eb0c36bee9866f74741537c26bc6e3887434418060fde2dc9484bfaba7e4",
+   "hash": "90cfaa36b7b3c8ebecbd8603ab3e4a43f7ff6c664790dab15cb4b9a50702bd1c"
   }
  ],
  "receipts": [
@@ -2458,6 +2838,72 @@
    "ts": "2026-11-24T07:26:07.569Z",
    "prevHash": "dfbec75e8dc08678274c56a2c427aa97bb7c8c074dd4fda34819c77aa810beff",
    "hash": "c24eb78a87f06f216638a7d452bd67d4daa557d73380f316b9ebd8a66c796a41"
+  },
+  {
+   "role": "buyer",
+   "resource": "http://localhost:4021/invoices/DEMO-293B/pay",
+   "purpose": "Lock LCK-393BFF: pay DEMO-293B (Mother Laundry)",
+   "buyerBadge": "JyP9U3BHQRbFTuQx4N1Gn",
+   "buyerAccount": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
+   "sellerAccount": "3wT8KDVgXJY3XRLkUg4nbDvo6G2SnFqtTVEmPMv7UbyonPh6h8",
+   "amount": "25000",
+   "asset": "CCD",
+   "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+   "txHash": "da46478c04111d38c3722a5bd019c487e4d8e0c94ba9215054eb0903c4bfc320",
+   "explorerUrl": "https://ccdexplorer.io/testnet/transaction/da46478c04111d38c3722a5bd019c487e4d8e0c94ba9215054eb0903c4bfc320",
+   "seq": 15,
+   "ts": "2026-11-29T05:17:00.596Z",
+   "prevHash": "c24eb78a87f06f216638a7d452bd67d4daa557d73380f316b9ebd8a66c796a41",
+   "hash": "020135f63edf7c96e075fe84dd7a454af93de5b46912b54ef059bde735b4008b"
+  },
+  {
+   "role": "seller",
+   "resource": "/invoices/DEMO-293B/pay",
+   "buyerAccount": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
+   "buyerBadge": "JyP9U3BHQRbFTuQx4N1Gn",
+   "sellerAccount": "3wT8KDVgXJY3XRLkUg4nbDvo6G2SnFqtTVEmPMv7UbyonPh6h8",
+   "sellerBadge": "JyP9TwhskJ6cKHDzW23Yj",
+   "amount": "25000",
+   "asset": "CCD",
+   "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+   "txHash": "da46478c04111d38c3722a5bd019c487e4d8e0c94ba9215054eb0903c4bfc320",
+   "seq": 16,
+   "ts": "2026-11-29T05:17:00.590Z",
+   "prevHash": "020135f63edf7c96e075fe84dd7a454af93de5b46912b54ef059bde735b4008b",
+   "hash": "542ebd6838f060a3f6f9d8ee87c4839e930fcf6b92bd26d27de046efe0dfb10a"
+  },
+  {
+   "role": "buyer",
+   "resource": "http://localhost:4021/invoices/DEMO-D644/pay",
+   "purpose": "Lock LCK-C01F51: pay DEMO-D644 (Pure Grow Africa)",
+   "buyerBadge": "JyP9U3BHQRbFTuQx4N1Gn",
+   "buyerAccount": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
+   "sellerAccount": "3wT8KDVgXJY3XRLkUg4nbDvo6G2SnFqtTVEmPMv7UbyonPh6h8",
+   "amount": "30000",
+   "asset": "CCD",
+   "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+   "txHash": "c946b7075eaf38dea7635c66c8331353a1a5ca7f4149f20a0cf43cc2d4dca5b4",
+   "explorerUrl": "https://ccdexplorer.io/testnet/transaction/c946b7075eaf38dea7635c66c8331353a1a5ca7f4149f20a0cf43cc2d4dca5b4",
+   "seq": 17,
+   "ts": "2026-11-29T06:08:57.439Z",
+   "prevHash": "542ebd6838f060a3f6f9d8ee87c4839e930fcf6b92bd26d27de046efe0dfb10a",
+   "hash": "422799c433ddffd90b62f5e1caabc166810d90ceac57f53ca10a62e6845a6432"
+  },
+  {
+   "role": "seller",
+   "resource": "/invoices/DEMO-D644/pay",
+   "buyerAccount": "39hY4WXQ6q42vMQQvrmrUeoVZiYEYv4tDjQuqKD3sBHW4coiFd",
+   "buyerBadge": "JyP9U3BHQRbFTuQx4N1Gn",
+   "sellerAccount": "3wT8KDVgXJY3XRLkUg4nbDvo6G2SnFqtTVEmPMv7UbyonPh6h8",
+   "sellerBadge": "JyP9TwhskJ6cKHDzW23Yj",
+   "amount": "30000",
+   "asset": "CCD",
+   "network": "ccd:4221332d34e1694168c2a0c0b3fd0f27",
+   "txHash": "c946b7075eaf38dea7635c66c8331353a1a5ca7f4149f20a0cf43cc2d4dca5b4",
+   "seq": 18,
+   "ts": "2026-11-29T06:08:57.523Z",
+   "prevHash": "422799c433ddffd90b62f5e1caabc166810d90ceac57f53ca10a62e6845a6432",
+   "hash": "b11ccc9e2af9502a035fadcaf2959336022909871d691f5ec34f43de9db2a196"
   }
  ],
  "anchors": [
