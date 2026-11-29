@@ -196,7 +196,7 @@ app.post("/api/agent/:action(pause|resume)", (req, res) => {
 
 // Wallet connect settings for the owner page (no secrets here: the project id is public).
 app.get("/api/session", (req, res) =>
-  res.json({ auth: authEnabled() && !(judgeOpen() && roleOf(req) === "judge" && !/cord_session=/.test(String(req.headers.cookie || ""))), open: judgeOpen(), role: roleOf(req), judgeMode: judgeEnabled(), judge: judgeEnabled() ? { ...judgeLimits(), releasedTodayEur: judgeReleasedTodayEur() } : null }));
+  res.json({ auth: authEnabled() && !(judgeOpen() && roleOf(req) === "judge" && !/cord_session=/.test(String(req.headers.cookie || ""))), open: judgeOpen(), ownerLogin: authEnabled(), role: roleOf(req), judgeMode: judgeEnabled(), judge: judgeEnabled() ? { ...judgeLimits(), releasedTodayEur: judgeReleasedTodayEur() } : null }));
 
 // ---- ProcureBot chat: built-in assistant (free) or Claude if ANTHROPIC_API_KEY is set. Never releases.
 app.get("/api/agent/info", (_req, res) => res.json({ mode: claudeEnabled() ? "claude" : "builtin", name: "ProcureBot" }));

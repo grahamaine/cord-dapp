@@ -101,7 +101,12 @@ export function mountAuth(app: express.Express, appName: string) {
     return res.redirect(302, "/login");
   });
 
-  app.get("/login", (req, res) => ((authEnabled() || judgeOpen()) && validSession(req) ? res.redirect(302, "/") : res.type("html").send(loginPage(appName))));
+  // Open judge mode needs no sign-in (this computer = owner, remote link = judge), so /login just goes to the dashboard,
+  // unless an owner on the remote link deliberately asks for the owner sign-in (/login?owner, needs DASHBOARD_PASSWORD).
+  app.get("/login", (req, res) => {
+    if (judgeOpen() && !(authEnabled() && "owner" in req.query)) return res.redirect(302, "/");
+    return (authEnabled() || judgeOpen()) && validSession(req) ? res.redirect(302, "/") : res.type("html").send(loginPage(appName));
+  });
 
   app.post("/api/login", (req, res) => {
     if (!authEnabled()) return res.json({ ok: true });
