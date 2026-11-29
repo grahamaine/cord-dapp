@@ -267,7 +267,27 @@ Without `DASHBOARD_PASSWORD`, any request arriving through a tunnel is refused, 
 ### Judge demo mode (`JUDGE_OPEN` or `JUDGE_PASSWORD`)
 **Simplest, no passwords:** set `JUDGE_OPEN=true` in `.env`, run `npm run all -- --remote` and send judges the
 printed link (or set it as `AGENT_URL` in Vercel so the site's "Open the AI agent" buttons go there). Anyone on the
-link is a judge with the limits below; on your own computer you are the owner without signing in.
+link is a judge with the limits below; on your own computer you are the owner without signing in, and no one is
+shown a sign-in page (`/login` goes straight to the dashboard; owners who set `DASHBOARD_PASSWORD` can still sign in
+through the link at `/login?owner`).
+
+Step by step on Windows (PowerShell):
+1. Put `JUDGE_OPEN=true` in `.env` (the `JUDGE_OPEN=true npm …` form is bash only; in PowerShell use `.env`, or
+   `$env:JUDGE_OPEN = "true"` for one window).
+2. Install cloudflared once: `winget install --id Cloudflare.cloudflared`, then open a **new** PowerShell window. If
+   `cloudflared --version` still isn't found (e.g. in a VS Code terminal), reload the path in that window:
+   `$env:Path = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User")`
+3. From the `cord-dapp` folder: `npm.cmd run all -- --remote --doctor`. The summary should read
+   **Judge demo: on, no passwords**.
+4. On a slower PC the dashboard can take a few minutes to answer, and the link step may give up first ("The dashboard
+   isn't running on port 4030"). Once `[web] Kakasa dashboard on http://127.0.0.1:4030` appears, run
+   `npm.cmd run remote` in a second window to get the `https://….trycloudflare.com/#agent` link.
+5. Set that link as `AGENT_URL` in Vercel (Production and Preview) and **redeploy**; the site only picks it up on a new
+   deployment. Never use `http://localhost:4030` there: on a judge's computer that points at their own machine.
+6. Keep both windows open while judges use it. A restart gives a new link, so update `AGENT_URL` again.
+7. As the owner, use `http://localhost:4030/` on this computer (not the trycloudflare link, which makes you a judge):
+   wallet-signed Release and **Anchor now** are owner-only. Afterwards, `npm.cmd run publish:judge` updates the
+   public judge view.
 
 **With a password** instead:
 Lets judges try the real agent themselves, on your computer or through the private link, without your wallet:
@@ -363,9 +383,10 @@ partner (planned, not built).
 - [ ] First live EURR payment on testnet (needs test EURR in the ProcureBot account)
 - [x] TenderScout's Base Sepolia and Solana devnet keys linked through CIS-8 (23 Nov, table at the top)
 - [x] First live EURC payment on Base Sepolia: MTN Uganda €1,150 (23 Nov)
-- [ ] First live EURC payment on Solana devnet: Corporate Security Services €3,200
+- [x] First live EURC payment on Solana devnet: Corporate Security Services €3,200 (24 Nov)
+- [x] Judge-mode release end-to-end through the open (no-password) remote link: €250 demo invoice, sponsored (29 Nov, [tx da46478c…](https://ccdexplorer.io/testnet/transaction/da46478c04111d38c3722a5bd019c487e4d8e0c94ba9215054eb0903c4bfc320))
 
-**Next (final, 9 Dec):** demo video. Price benchmarks in `src/seller/data.ts` are still sample data.
+**Next (final, 9 Dec):** demo video and submission. Price benchmarks in `src/seller/data.ts` are still sample data (illustrative amounts).
 
 ---
 

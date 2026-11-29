@@ -414,7 +414,7 @@ api("/api/session").then((s) => {
   session = s;
   if (!s.auth) $("#logout-btn").classList.add("hidden");
   // Open judge mode: judges aren't signed in, so offer the owner sign-in instead of Sign out.
-  if (s.open && isJudge() && !s.auth) { const b = $("#logout-btn"); b.classList.remove("hidden"); b.textContent = "Owner sign-in"; b.onclick = () => { location.href = "/login"; }; }
+  if (s.open && isJudge() && !s.auth && s.ownerLogin) { const b = $("#logout-btn"); b.classList.remove("hidden"); b.textContent = "Owner sign-in"; b.onclick = () => { location.href = "/login?owner"; }; }
   if (s.judgeMode || isJudge()) $("#demo-inv").classList.remove("hidden");
   if (isJudge()) {
     document.body.classList.add("judge");
