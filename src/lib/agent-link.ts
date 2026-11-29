@@ -67,7 +67,8 @@ const offlinePage = (appName: string, updatedAt?: string) => `<!doctype html><ht
 running it at the moment${updatedAt ? ` (last online link published ${new Date(updatedAt).toUTCString()})` : ""}.</p>
 <p>Everything it has done is still public and checked against Concordium:</p>
 <p><a class="btn btn-primary" href="/judge">Open the judge view</a> <a class="btn btn-outline" href="/">About ${appName}</a>
-<a class="btn btn-outline" href="https://github.com/grahamaine/cord-dapp#run-it-testnet">Run the agent yourself</a></p>
+<a class="btn btn-outline" href="https://codespaces.new/grahamaine/cord-dapp?quickstart=1">Run it in Codespaces</a>
+<a class="btn btn-outline" href="https://github.com/grahamaine/cord-dapp#run-it-testnet">Run it on your computer</a></p>
 <p class="muted">This page tries again each time you open it, so it works as soon as the agent is back.</p>
 </main></body></html>`;
 

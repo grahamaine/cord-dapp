@@ -1,0 +1,15 @@
+{
+  "name": "Kakasa (cord-dapp) on Concordium testnet",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm install && ([ -f .env ] || cp .env.example .env)",
+  "postAttachCommand": "echo 'Kakasa: fill in .env (see README > Run it), then: npm run all -- --doctor'",
+  "forwardPorts": [4030, 4021, 4020],
+  "portsAttributes": {
+    "4030": { "label": "AI agent (owner dashboard)", "onAutoForward": "openBrowser" },
+    "4021": { "label": "TenderScout seller", "onAutoForward": "silent" },
+    "4020": { "label": "Facilitator (sponsors fees)", "onAutoForward": "silent" }
+  },
+  "customizations": {
+    "codespaces": { "openFiles": ["README.md", ".env"] }
+  }
+}

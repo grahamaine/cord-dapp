@@ -35,6 +35,25 @@ receipts (8) chains intact, all 3 anchors match their on-chain data, all 4 payme
 | Audit anchor: entries 1–35, receipts 1–8 | | owner | [c5c36694…](https://ccdexplorer.io/testnet/transaction/c5c36694428de46b6d49d29d00399827ddf4eb347c54b6ab0911ec4b8b79ddca) |
 | Audit anchor: entries 1–36, receipts 1–8 | | owner | [fb3325d2…](https://ccdexplorer.io/testnet/transaction/fb3325d2e26412b6bc1422857c45fb28d32d120aea9e0fa8de52261b4c398af2) |
 
+**Servers and links**
+
+| Server | Where | Link | Online |
+|---|---|---|---|
+| Public site + TenderScout seller (Agent Card, priced endpoints) | Vercel | https://cord-dapp.vercel.app | always |
+| Judge view (records re-checked against Concordium) | Vercel | https://cord-dapp.vercel.app/judge | always |
+| Agent Cards | Vercel | [TenderScout](https://cord-dapp.vercel.app/.well-known/agent-card.json) · [ProcureBot](https://cord-dapp.vercel.app/procurebot/.well-known/agent-card.json) | always |
+| Is the live agent up? | Vercel | https://cord-dapp.vercel.app/api/public/agent-link | always |
+| **AI agent (ProcureBot owner dashboard), judge mode** | owner's computer, via Cloudflare tunnel | **https://cord-dapp.vercel.app/agent** | while the owner's computer runs it |
+| AI agent, your own copy | your computer or Codespaces | http://localhost:4030 | when you run it |
+| TenderScout seller, your own copy | your computer or Codespaces | http://localhost:4021 | when you run it |
+| Facilitator (sponsors fees), your own copy | your computer or Codespaces | http://localhost:4020 | when you run it |
+
+**Run it yourself (free).** [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/grahamaine/cord-dapp?quickstart=1)
+runs it in your browser on your own free GitHub hours: it installs everything and creates `.env`; fill in three
+testnet accounts ([Run it](#run-it-testnet)) and run `npm run all -- --doctor`. The dashboard opens on port 4030.
+On your own computer: `git clone https://github.com/grahamaine/cord-dapp`, `npm install`, `cp .env.example .env`,
+fill it in, `npm run all -- --doctor` (Windows PowerShell: `npm.cmd`).
+
 **Judge-mode payment (29 Nov 2026).** Through the open (no-password) judge link, a €250 demo invoice was created,
 prepared by ProcureBot and released as a judge, fee sponsored by the facilitator:
 [da46478c…](https://ccdexplorer.io/testnet/transaction/da46478c04111d38c3722a5bd019c487e4d8e0c94ba9215054eb0903c4bfc320).
